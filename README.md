@@ -1,11 +1,19 @@
+# Lakmal Kaviratne — Portfolio
 
-  # Design Template Creation
+UX & Product Designer portfolio (lakmalkaviratne.com). Built with Figma Make
+(React + Vite + Tailwind), deployed on Vercel.
 
-  This is a code bundle for Design Template Creation. The original project is available at https://www.figma.com/design/zF5Tb9wM14sLRyQEiCOqzF/Design-Template-Creation.
+Original Figma project: https://www.figma.com/design/zF5Tb9wM14sLRyQEiCOqzF/Design-Template-Creation
 
-  ## Running the code
+## Running the code
 
-  Run `npm i` to install the dependencies.
+Requires Node 22 (see `.nvmrc`) and pnpm.
 
-  Run `npm run dev` to start the development server.
-  
+```bash
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm build
+```
+
+Do not commit `node_modules` or `dist` (see `.gitignore`).
+
