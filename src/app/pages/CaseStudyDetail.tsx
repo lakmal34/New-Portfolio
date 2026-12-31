@@ -12,13 +12,10 @@ import taughtByNonProfit from '../../imports/TaughtbyNonProfit_desktop.png';
 import learnTM from '../../imports/LearnTM_desktop.png';
 import singleTMCenter from '../../imports/SingleTMCenter_desktop.png';
 import bookLocal from '../../imports/BookLocal_desktop-6.png';
-<<<<<<< HEAD
-=======
 import fitRadioLogin from '../../imports/Login.png';
 import fitRadioPlayer from '../../imports/Player-1.png';
 import fitRadioPlayer2 from '../../imports/Player.png';
 import fitRadioStartSession from '../../imports/Start_Session.png';
->>>>>>> 1f9d50190 (ui)
 
 const caseStudyData: Record<string, {
   title: string;
@@ -30,9 +27,6 @@ const caseStudyData: Record<string, {
   heroVideo?: string;
   images: string[];
   overview: string;
-<<<<<<< HEAD
-  challenge: string;
-=======
   keyChallenges?: string[];
   keyChallengesConclusion?: string;
   challenge: string;
@@ -61,7 +55,6 @@ const caseStudyData: Record<string, {
     visualList: string[];
     conclusion: string;
   };
->>>>>>> 1f9d50190 (ui)
   solution: string;
 }> = {
   'transcendental-meditation': {
@@ -93,17 +86,6 @@ const caseStudyData: Record<string, {
     heroImage: 'https://images.unsplash.com/photo-1615799936413-7e1cd55d55e5?w=1200&h=800&fit=crop',
     heroVideo: fitRadioVideo,
     images: [
-<<<<<<< HEAD
-      'https://images.unsplash.com/photo-1615799936413-7e1cd55d55e5?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1606135703721-fe8f08b95b4e?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=1200&h=800&fit=crop',
-    ],
-    overview: 'A complete visual identity system for a forward-thinking brand.',
-    challenge: 'Creating a cohesive brand identity that communicates innovation while remaining timeless.',
-=======
       fitRadioLogin,
       fitRadioPlayer,
       fitRadioPlayer2,
@@ -186,7 +168,6 @@ const caseStudyData: Record<string, {
       visualList: ['Bold typography', 'High contrast', 'Vibrant brand colours', 'Dynamic layouts', 'Purposeful motion and transitions', 'Clear and accessible interaction patterns'],
       conclusion: 'The result was an experience that felt alive, energetic, and aligned with the FitRadio brand.',
     },
->>>>>>> 1f9d50190 (ui)
     solution: 'Built a comprehensive design system including logo, color palette, typography, and brand guidelines that scale across all touchpoints.'
   },
   'bizzhub': {
@@ -210,7 +191,7 @@ const caseStudyData: Record<string, {
   },
   'project-management': {
     title: 'Project Management',
-    description: 'Interior Design Showcase',
+    description: 'Designing clarity for complex team workflows.',
     role: 'Creative Director',
     year: '2024',
     client: 'Project Management',
@@ -223,9 +204,9 @@ const caseStudyData: Record<string, {
       'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1200&h=800&fit=crop',
     ],
-    overview: 'A digital showcase for contemporary interior design projects.',
-    challenge: 'Presenting interior design work in a way that captures the atmosphere and attention to detail.',
-    solution: 'Developed a photography-first layout with careful attention to spacing, typography, and transitions that mirror the calm sophistication of the physical spaces.'
+    overview: 'Managing projects often involves multiple teams, deadlines and workflows spread across different tools, making it hard to keep everyone aligned.',
+    challenge: 'Scattered project information, difficult task tracking and limited visibility into progress and team collaboration.',
+    solution: 'Designed a flexible project management platform with clear project visibility, simple task management and effective team collaboration.'
   }
 };
 
@@ -357,8 +338,6 @@ export function CaseStudyDetail() {
               The Challenge
             </h2>
             <p className="text-lg leading-relaxed text-gray-700">{study.overview}</p>
-<<<<<<< HEAD
-=======
             {study.keyChallenges && (
               <div className="mt-8">
                 <h3 className="text-lg mb-4 text-gray-900" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
@@ -377,7 +356,6 @@ export function CaseStudyDetail() {
                 )}
               </div>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
 
           <div>
@@ -385,17 +363,6 @@ export function CaseStudyDetail() {
               Understanding the Journey
             </h2>
             <p className="text-lg leading-relaxed text-gray-700 mb-8">{study.challenge}</p>
-<<<<<<< HEAD
-            <div className="flex flex-wrap items-center gap-2">
-              {['Curiosity', 'Learning', 'Trust Building', 'Finding a Local Centre', 'Course Enrolment', 'Practice'].map((step, i, arr) => (
-                <div key={step} className="flex items-center gap-2">
-                  <span className="text-sm text-gray-600 border border-gray-200 rounded-full px-4 py-1.5">{step}</span>
-                  {i < arr.length - 1 && <span className="text-gray-300">→</span>}
-                </div>
-              ))}
-            </div>
-            <p className="text-lg leading-relaxed text-gray-700 mt-8">The design needed to support each stage without overwhelming users with information.</p>
-=======
             {study.journeySteps ? (
               <div className="flex flex-wrap items-start gap-3">
                 {study.journeySteps.map((step, i, arr) => (
@@ -434,26 +401,10 @@ export function CaseStudyDetail() {
             ) : (
               <p className="text-lg leading-relaxed text-gray-700 mt-8">The design needed to support each stage without overwhelming users with information.</p>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
 
           <div>
             <h2 className="text-2xl mb-4" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
-<<<<<<< HEAD
-              Designing for Calm
-            </h2>
-            <p className="text-lg leading-relaxed text-gray-700 mb-6">{study.solution}</p>
-            <p className="text-lg text-gray-700 mb-4">The experience focused on:</p>
-            <ul className="space-y-2 mb-8">
-              {['Reduced visual noise', 'Clear information hierarchy', 'Guided content journeys', 'Improved readability', 'Intentional use of whitespace', 'Consistent interaction patterns'].map((item) => (
-                <li key={item} className="text-lg text-gray-700 flex items-start gap-3">
-                  <span className="mt-2 w-1 h-1 rounded-full bg-gray-400 flex-shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="text-lg leading-relaxed text-gray-700">Rather than competing for attention, the interface was designed to create a sense of clarity and focus.</p>
-=======
               {study.designSectionTitle ?? 'Designing for Calm'}
             </h2>
             {study.designSectionContent ? (
@@ -500,26 +451,12 @@ export function CaseStudyDetail() {
                 <p className="text-lg leading-relaxed text-gray-700">Rather than competing for attention, the interface was designed to create a sense of clarity and focus.</p>
               </>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
 
           <div>
             <h2 className="text-2xl mb-4" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
               Building a Scalable Design System
             </h2>
-<<<<<<< HEAD
-            <p className="text-lg leading-relaxed text-gray-700 mb-6">One of the most significant parts of the project was establishing a reusable design system.</p>
-            <p className="text-lg text-gray-700 mb-4">The system included:</p>
-            <ul className="space-y-2 mb-8">
-              {['Design foundations', 'Typography standards', 'Colour tokens', 'Spacing scales', 'Reusable components', 'Responsive patterns', 'Accessibility guidelines'].map((item) => (
-                <li key={item} className="text-lg text-gray-700 flex items-start gap-3">
-                  <span className="mt-2 w-1 h-1 rounded-full bg-gray-400 flex-shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="text-lg leading-relaxed text-gray-700">The goal was to create a shared language that could support future growth while maintaining consistency across the experience.</p>
-=======
             {study.designSystemContent ? (
               <>
                 {study.designSystemContent.intro.split('\n\n').map((para, i) => (
@@ -557,25 +494,12 @@ export function CaseStudyDetail() {
                 <p className="text-lg leading-relaxed text-gray-700">The goal was to create a shared language that could support future growth while maintaining consistency across the experience.</p>
               </>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
 
           <div>
             <h2 className="text-2xl mb-4" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
               Creating Consistency at Scale
             </h2>
-<<<<<<< HEAD
-            <p className="text-lg text-gray-700 mb-4">The design system enabled:</p>
-            <ul className="space-y-2 mb-8">
-              {['Faster design iteration', 'Improved collaboration', 'More consistent user experiences', 'Easier maintenance and expansion'].map((item) => (
-                <li key={item} className="text-lg text-gray-700 flex items-start gap-3">
-                  <span className="mt-2 w-1 h-1 rounded-full bg-gray-400 flex-shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="text-lg leading-relaxed text-gray-700">By moving from isolated page designs to a system-based approach, the organisation gained a foundation capable of supporting future digital initiatives.</p>
-=======
             {study.scaleContent ? (
               <>
                 {study.scaleContent.intro.split('\n\n').map((para, i) => (
@@ -605,25 +529,12 @@ export function CaseStudyDetail() {
                 <p className="text-lg leading-relaxed text-gray-700">By moving from isolated page designs to a system-based approach, the organisation gained a foundation capable of supporting future digital initiatives.</p>
               </>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
 
           <div>
             <h2 className="text-2xl mb-4" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
               Outcome
             </h2>
-<<<<<<< HEAD
-            <p className="text-lg leading-relaxed text-gray-700 mb-6">The redesigned experience better aligned the digital product with the values of the organisation.</p>
-            <p className="text-lg leading-relaxed text-gray-700">The result was a clearer information architecture, a more approachable user journey, and a scalable design foundation that supports both current and future needs.</p>
-          </div>
-
-          <div>
-            <h2 className="text-2xl mb-4" style={{ fontFamily: '"Fraunces", serif', fontWeight: 400 }}>
-              Outcome
-            </h2>
-            <p className="text-lg leading-relaxed text-gray-700 mb-6">The redesigned experience better aligned the digital product with the values of the organisation.</p>
-            <p className="text-lg leading-relaxed text-gray-700">The result was a clearer information architecture, a more approachable user journey, and a scalable design foundation that supports both current and future needs.</p>
-=======
             {study.outcomeContent ? (
               <>
                 <p className="text-lg leading-relaxed text-gray-700 mb-8">{study.outcomeContent.intro}</p>
@@ -643,7 +554,6 @@ export function CaseStudyDetail() {
                 <p className="text-lg leading-relaxed text-gray-700">The result was a clearer information architecture, a more approachable user journey, and a scalable design foundation that supports both current and future needs.</p>
               </>
             )}
->>>>>>> 1f9d50190 (ui)
           </div>
         </div>
       </section>
